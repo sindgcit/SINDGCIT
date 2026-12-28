@@ -42,7 +42,8 @@ h1,h2,h3{ line-height:1.2; text-wrap:balance; }
 .barra .miolo{ display:flex; align-items:center; gap:22px; min-height:var(--barra); }
 .barra a{ color:#fff; text-decoration:none; font-weight:700; font-size:.95rem; }
 .barra a:hover{ text-decoration:underline; }
-.barra .filie{ margin-left:auto; }
+.barra .insta{ margin-left:auto; }
+.barra .insta + .filie{ margin-left:0; }
 .barra :focus-visible{ outline-color:#fff; }
 .barra .sigla{ display:none; font-weight:700; font-size:1.1rem; }
 .menu-botao{ display:none; }
@@ -287,6 +288,7 @@ form.contato button{ justify-self:start; margin-top:8px; }
 .nota{ font-size:.95rem; margin:4px 0 0; }
 .contatos{ margin:0; }
 .linha{ display:inline-block; margin-right:18px; }
+.linha a, .barra a{ white-space:nowrap; }
 .contatos dt{ font-weight:700; color:var(--marinho); margin-top:16px; }
 .contatos dt:first-child{ margin-top:0; }
 .contatos dd{ margin:0; font-size:1.05rem; }
@@ -298,11 +300,12 @@ footer img{ display:block; width:100%; height:auto; }
 footer p{ margin:0 0 4px; }
 footer .direitos{ background:var(--vermelho); color:#fff; text-align:center; padding:12px 20px; margin:0; font-size:.95rem; }
 .ligar{
-  position:fixed; right:16px; bottom:16px; z-index:35; width:60px; height:60px; border-radius:50%; display:grid; place-items:center;
-  background:var(--azul); color:#fff; box-shadow:0 0 0 4px #fff, 0 8px 22px rgba(0,32,56,.45);
+  position:fixed; right:16px; bottom:16px; z-index:35; min-height:50px; padding:0 18px 0 14px; border-radius:25px;
+  display:flex; align-items:center; gap:9px; font-weight:700; text-decoration:none;
+  background:var(--azul); color:#fff; box-shadow:0 0 0 3px #fff, 0 8px 22px rgba(0,32,56,.45);
 }
 .ligar:hover{ background:var(--marinho); }
-.ligar svg{ width:28px; height:28px; }
+.ligar svg{ width:26px; height:26px; }
 
 /* CONVÊNIOS */
 .intro-conv{ text-align:center; max-width:62ch; margin:0 auto 26px; font-size:1.1rem; }
@@ -321,6 +324,7 @@ h1.titulo{ margin:0 0 10px; }
 .conv-como{ background:var(--bg); }
 .conv-como .miolo > *{ max-width:72ch; }
 
+@media (max-width:1180px){ .barra .mail{ display:none; } }
 /* TABLET E CELULAR */
 @media (max-width:980px){
   .menu-botao{
@@ -328,7 +332,8 @@ h1.titulo{ margin:0 0 10px; }
   }
   .menu-botao::before{ content:""; width:22px; height:14px; border:solid #fff; border-width:3px 0; background:linear-gradient(#fff,#fff) center/100% 3px no-repeat; }
   .barra .sigla{ display:block; }
-  .barra .tel, .barra .mail{ display:none; }
+  .barra .tel, .barra .mail, .barra .insta{ display:none; }
+  .barra .insta + .filie{ margin-left:auto; }
   .topo .miolo{ grid-template-columns:130px minmax(0,1fr); column-gap:22px; align-items:center; padding-bottom:20px; }
   .topo .logo{ grid-row:1; }
   .topo h1, .nome-site{ margin:0; font-size:1.35rem; }
@@ -383,7 +388,7 @@ h1.titulo{ margin:0 0 10px; }
   .quem .duas{ grid-template-columns:1fr; }
   .diretoria{ grid-template-columns:repeat(2, minmax(0,1fr)); gap:0 18px; }
   footer .miolo{ grid-template-columns:84px minmax(0,1fr); gap:16px; }
-  footer .direitos{ padding:14px 92px 14px 20px; text-align:left; }
+  footer .direitos{ padding:14px 20px 80px; }
 }
 @media (prefers-reduced-motion:reduce){
   html{ scroll-behavior:auto; }
