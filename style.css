@@ -108,7 +108,7 @@ h1,h2,h3{ line-height:1.2; text-wrap:balance; }
 .rapidos .botao{ font-size:.95rem; padding-left:14px; gap:6px; }
 
 /* BANNER DE INFORMES */
-.banner{ position:relative; background:var(--marinho); }
+.banner{ position:relative; overflow-x:clip; background:var(--marinho); }
 .trilho{ display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; }
 .trilho::-webkit-scrollbar{ display:none; }
 .trilho:focus-visible{ outline-offset:-5px; outline-color:var(--dourado); }
@@ -310,8 +310,13 @@ footer .direitos{ background:var(--vermelho); color:#fff; text-align:center; pad
 
 /* PALAVRA DO PRESIDENTE */
 .cartaz.marinho{ background-color:var(--marinho); }
-.cartaz.com-presidente{ grid-column:1 / -1; flex-direction:row; align-items:center; justify-content:flex-start; gap:40px; min-height:0; padding:28px 34px; }
-.com-presidente .retrato{ width:170px; height:auto; flex:none; clip-path:polygon(0 0, 100% 0, 100% 92%, 0 100%); }
+/* figura recortada: sai da base do quadro e a cabeça passa um pouco do topo */
+.cartaz.com-presidente{ --fig:300px; --painel:390px; grid-column:1 / -1; margin-top:26px; min-height:286px; padding:28px 34px 28px calc(var(--painel) + 26px); overflow:visible; clip-path:inset(-60px 0 0 0); }
+.com-presidente::before, .com-presidente::after{ content:""; position:absolute; left:0; top:0; bottom:0; width:var(--painel); clip-path:polygon(0 0, 100% 0, calc(100% - 92px) 100%, 0 100%); }
+.com-presidente::before{ width:calc(var(--painel) + 7px); background:var(--dourado); }
+.com-presidente::after{ background:repeating-conic-gradient(from 0deg at 48% 46%, rgba(255,255,255,.13) 0 6deg, transparent 6deg 15deg) var(--vermelho); }
+.com-presidente .figura-pres{ position:absolute; z-index:1; left:26px; bottom:0; width:var(--fig); height:auto; }
+.com-presidente > div{ position:relative; z-index:1; }
 .com-presidente p{ font-size:1.2rem; max-width:46ch; }
 .com-presidente .botao{ background:linear-gradient(112deg, var(--vermelho) calc(100% - 46px), var(--azul) calc(100% - 45px)); }
 .palavra{ display:grid; grid-template-columns:280px minmax(0,68ch); gap:30px 60px; justify-content:center; align-items:start; }
@@ -376,6 +381,7 @@ h1.titulo{ margin:0 0 10px; }
   .tile.l7 h3{ font-size:1.3rem; }
   .destaques{ grid-template-columns:1fr; }
 }
+@media (max-width:370px){ .pontos button{ width:24px; } .atualizado{ font-size:.8rem !important; padding:4px 6px !important; } }
 @media (max-width:680px){
   .topo .miolo{ grid-template-columns:104px minmax(0,1fr); column-gap:16px; padding-top:14px; }
   .topo h1, .nome-site{ font-size:1.18rem; }
@@ -403,11 +409,13 @@ h1.titulo{ margin:0 0 10px; }
   .cartaz .app{ left:20px; right:auto; top:26px; margin:0; width:88px; height:88px; border-radius:19px; }
   .duas{ grid-template-columns:1fr; }
   .rapidos .botao:first-child{ grid-column:1 / -1; }
-  .cartaz.com-presidente{ align-items:flex-start; gap:18px; padding:22px 18px; }
-  .com-presidente .retrato{ width:104px; }
-  .com-presidente p{ font-size:1.05rem; }
-  .com-presidente .botao{ font-size:.95rem; padding-left:14px; gap:4px; }
-  .com-presidente .botao::after{ margin-left:22px; }
+  .cartaz.com-presidente{ --fig:min(53vw, 240px); --zona:calc(var(--fig) * 1.14 - 38px); margin-top:14px; min-height:0; padding:0 0 24px; display:block; }
+  .com-presidente::before, .com-presidente::after{ bottom:auto; height:var(--zona); width:calc(var(--fig) + 10px); clip-path:polygon(0 0, 100% 0, calc(100% - 44px) 100%, 0 100%); }
+  .com-presidente::before{ width:calc(var(--fig) + 16px); }
+  .com-presidente .figura-pres{ left:-8px; bottom:auto; top:-38px; }
+  .cartaz.com-presidente h3{ display:flex; align-items:center; height:var(--zona); margin:0; padding:0 8px 0 calc(var(--fig) + 14px); font-size:clamp(1.1rem, 5.2vw, 1.5rem); }
+  .com-presidente p{ margin:18px 18px; font-size:1.08rem; }
+  .com-presidente .botao{ margin-left:18px; }
   .palavra{ grid-template-columns:1fr; gap:22px; }
   .palavra figure{ position:static; display:flex; align-items:center; gap:18px; }
   .palavra figure img{ width:140px; }
