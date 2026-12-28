@@ -388,8 +388,9 @@ h1.titulo{ margin:0 0 10px; }
   .traco{ display:none; }
   .rapidos{ display:grid; grid-template-columns:1fr 1fr; gap:8px; padding-top:14px; }
   .rapidos .botao{ padding:8px 10px 8px 12px; font-size:.95rem; }
-  .aviso{ grid-template-columns:1fr; grid-template-rows:200px auto; min-height:0; --rx:90%; --ry:112%; }
+  .aviso{ grid-template-columns:1fr; grid-template-rows:clamp(200px, 52vw, 330px) auto; min-height:0; --rx:90%; --ry:112%; }
   .aviso-foto{ order:-1; clip-path:polygon(0 0,100% 0,100% 86%,0 100%); }
+  .aviso-foto img{ object-position:50% 20%; } /* não corta a cabeça de quem está na foto */
   .aviso-texto{ padding:16px 20px 108px; align-self:start; }
   .aviso-texto h2{ font-size:1.6rem; }
   .aviso-texto p{ font-size:1.05rem; }
