@@ -9,7 +9,8 @@
   <meta name="google-site-verification" content="kih8IMcE4jF1bYS2Q6RsyeyjycyxDW71IBKxObh9U1k" />
   <link rel="icon" href="imagens/icone.png" type="image/png">
   <script>document.documentElement.className = "js";</script>
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="preload" href="fontes/lema.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=7">
   <meta name="description" content="Sindicato dos Guardas Civis Municipais de Timon - Defesa, valorização e representação da categoria">
   <meta name="keywords" content="Guarda Municipal, Timon, SINDGCIT, Segurança, Sindicato">
   <meta name="author" content="SINDGCIT">
@@ -51,10 +52,15 @@
     </div>
   </div>
 
-  <!-- CABEÇALHO -->
+  <!-- ABERTURA: cabeçalho, chamada e atalhos sobre a foto da viatura -->
+  <div class="apresentacao" id="abertura">
+  <div class="cena" aria-hidden="true">
+    <picture><source media="(max-width:680px)" srcset="imagens/abertura-960.webp"><img src="imagens/abertura-1728.webp" alt="" width="1728" height="1274" fetchpriority="high"></picture>
+    <i class="penumbra"></i><i class="luz"></i><i class="luz direita"></i>
+  </div>
   <header class="topo">
     <div class="miolo">
-    <a class="logo" href="#inicio"><img src="imagens/logo-sindgcit.webp" alt="SINDGCIT, página inicial" width="400" height="409"></a>
+    <a class="logo" href="#inicio"><img src="imagens/logo-escuro.webp" alt="SINDGCIT, página inicial" width="400" height="409"></a>
     <h1><span>SINDGCIT</span> <b class="traco">-</b> Sindicato dos Guardas Civis de Timon</h1>
     <nav class="menu" id="menu" aria-label="Menu principal">
       <ul>
@@ -86,20 +92,28 @@
         <button type="submit" aria-label="Buscar"><svg aria-hidden="true"><use href="#i-lupa"/></svg></button>
       </form>
     </nav>
-    <div class="rapidos">
+    </div>
+  </header>
+  <section class="chamada" aria-label="Apresentação">
+    <div class="miolo">
+      <p class="lema"><span><b>Lutando</b></span> <span><b>por <em>ideais</em></b></span></p>
+      <p class="frase">Unidos pela valorização e defesa da categoria.</p>
+      <div class="acoes"><a class="botao" href="#informes">Ver informes</a><a class="botao branco" href="#filiacao">Filie-se</a></div>
+    </div>
+  </section>
+    <nav class="rapidos" aria-label="Acesso rápido">
       <a class="botao" href="palavra-do-presidente.html">Palavra do Presidente</a>
       <a class="botao" href="modelo_filiação.pdf" target="_blank" rel="noopener">Ficha de filiação</a>
       <a class="botao" href="convenios.html">Convênios</a>
       <a class="botao" href="treino.html">Treino da Guarda</a>
       <a class="botao" href="#legislacao">Legislação</a>
-    </div>
-    </div>
-  </header>
+    </nav>
+  </div>
 
   <main id="conteudo">
 
   <!-- BANNER DE INFORMES: para trocar os avisos, edite só o arquivo banner.json -->
-  <div class="banner" role="region" aria-label="Informes do sindicato">
+  <div class="banner" id="informes" role="region" aria-label="Informes do sindicato">
     <div class="trilho" id="trilho" tabindex="0">
       <article class="aviso raios">
         <div class="aviso-texto">
@@ -576,8 +590,9 @@
     </div>
     <p class="direitos">© 2026 - Sindicato dos Guardas Civis Municipais de Timon - SINDGCIT</p>
   </footer>
-  <a class="ligar" href="https://wa.me/5586998562002" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-balao"/></svg>WhatsApp</a>
+  <a class="ligar" href="https://wa.me/5586998562002" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-balao"/></svg><span>WhatsApp</span></a>
 
-  <script src="site.js?v=1"></script>
+  <script src="site.js?v=2"></script>
+  <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script>
 </body>
 </html>
