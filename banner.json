@@ -1,0 +1,39 @@
+{
+  "como_usar": "Informes do banner grande da página inicial. Para trocar, edite a lista 'avisos' e mude 'atualizado_em'. Cada aviso some sozinho depois da data 'ate' (AAAA-MM-DD); deixe vazio para não vencer. 'cor': marinho, vermelho ou azul. 'foto': uma imagem da pasta imagens. Para usar uma arte pronta no lugar do texto, preencha 'arte' com o arquivo (1600 x 520 px) e 'titulo' com o que está escrito nela.",
+  "atualizado_em": "2026-12-28",
+  "avisos": [
+    {
+      "etiqueta": "Informe da semana",
+      "titulo": "Recesso de fim de ano vai até 1º de janeiro",
+      "texto": "Serviços essenciais seguem em escala de plantão. Quem cumprir a jornada normal na escala não recebe hora extra; o serviço extraordinário efetivamente prestado segue a lei e o estatuto.",
+      "botao": "Ver as regras do decreto",
+      "link": "#recesso-2026",
+      "foto": "imagens/foto-viatura.jpg",
+      "cor": "marinho",
+      "arte": "",
+      "ate": "2027-01-01"
+    },
+    {
+      "etiqueta": "Estatuto da GCM",
+      "titulo": "Categoria segue sem proposta concreta para 2027",
+      "texto": "A Comissão de Revisão Estatutária não apresentou ao SINDGCIT propostas de reajuste nem de alterações no Estatuto.",
+      "botao": "Entenda a situação",
+      "link": "#revisao-estatuto-2027",
+      "foto": "imagens/foto-guardas.jpg",
+      "cor": "vermelho",
+      "arte": "",
+      "ate": ""
+    },
+    {
+      "etiqueta": "19 anos da GCM",
+      "titulo": "Câmara recebe pedido de sessão solene para 14 de janeiro",
+      "texto": "O requerimento propõe a homenagem às 9h. A data só fica confirmada se o plenário aprovar.",
+      "botao": "Ver o pedido",
+      "link": "#sessao-solene-19-anos-gcm",
+      "foto": "imagens/foto-patrulha.jpg",
+      "cor": "azul",
+      "arte": "",
+      "ate": "2027-01-14"
+    }
+  ]
+}

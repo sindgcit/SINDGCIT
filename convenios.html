@@ -5,86 +5,97 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Convênios - SINDGCIT</title>
   <link rel="canonical" href="https://sindgcit.github.io/convenios.html" />
-  <link rel="icon" href="https://i.imgur.com/CvIjTh6.png" type="image/png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="imagens/icone.png" type="image/png">
+  <script>document.documentElement.className = "js";</script>
+  <link rel="stylesheet" href="style.css?v=3">
   <meta name="description" content="Convênios e parcerias do SINDGCIT para os Guardas Civis Municipais de Timon: academias, saúde, ótica, Sesc e serviços.">
-  <style>
-    .conv-topo{
-      background: var(--azul-escuro);
-      color:#fff;
-      text-align:center;
-      padding: 36px 16px 30px;
-    }
-    .conv-topo img{ width:92px; height:92px; border-radius:50%; object-fit:cover; background:#fff; }
-    .conv-topo h1{ margin:12px 0 6px; font-size:1.8rem; }
-    .conv-topo p{ margin:0 auto; max-width:640px; opacity:.92; }
-
-    .conv-filtros{ display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin: 0 0 6px; }
-    .conv-filtros button{
-      font: inherit; font-weight:700; font-size:.92rem;
-      background:#fff; color:var(--azul-escuro);
-      border:2px solid var(--azul-escuro); border-radius:999px;
-      padding:8px 14px; cursor:pointer; min-height:44px;
-    }
-    .conv-filtros button[aria-pressed="true"]{ background:var(--azul-escuro); color:#fff; }
-
-    .conv-grade{
-      display:grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap:14px;
-      margin-top:14px;
-    }
-    .conv-card{
-      background:#fff;
-      border:1px solid var(--cinza-borda);
-      border-top:5px solid var(--azul);
-      border-radius:10px;
-      padding:16px;
-      display:flex; flex-direction:column; gap:8px;
-    }
-    .conv-card[data-cat="academia"]{ border-top-color:#c8102e; }
-    .conv-card[data-cat="saude"]{ border-top-color:#2e7d32; }
-    .conv-card[data-cat="lazer"]{ border-top-color:#0055aa; }
-    .conv-card[data-cat="servicos"]{ border-top-color:#e07b00; }
-    .conv-tag{
-      align-self:flex-start; font-size:.78rem; font-weight:700; letter-spacing:.04em;
-      text-transform:uppercase; color:#555; background:#eef1f6; border-radius:4px; padding:2px 8px;
-    }
-    .conv-card h3{ margin:0; color:var(--azul-escuro); font-size:1.2rem; }
-    .conv-beneficio{
-      font-weight:800; font-size:1.15rem; color:#c8102e; margin:0;
-    }
-    .conv-card p{ margin:0; }
-    .conv-quem{ font-size:.92rem; color:#555; }
-    .conv-card a{ color:var(--azul); font-weight:700; }
-
-    .conv-como ol{ padding-left:20px; margin:8px 0 0; }
-    .conv-como li{ margin-bottom:6px; }
-    .conv-aviso{ font-size:.92rem; color:#555; }
-    .voltar{ display:inline-block; margin: 0 16px; font-weight:700; color:var(--azul-escuro); }
-  </style>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-lupa" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="13"/><path d="M31 31l11 11"/></g></symbol>
+    <symbol id="i-fone" viewBox="0 0 48 48"><g fill="currentColor"><path d="M14 5l7 10-4 5c2 5 6 9 11 11l5-4 10 7c-1 6-4 9-9 9C19 42 6 29 5 14c0-5 3-8 9-9z"/></g></symbol>
+    <symbol id="i-tocar" viewBox="0 0 48 48"><g fill="currentColor"><path d="M10 5l32 19-32 19z"/></g></symbol>
+    <symbol id="i-esq" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M30 8L14 24l16 16"/></g></symbol>
+    <symbol id="i-dir" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8l16 16-16 16"/></g></symbol>
+    <symbol id="i-doc" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4h18l9 9v31H11zM29 4v9h9M17 22h15M17 29h15M17 36h9"/></g></symbol>
+    <symbol id="i-camera" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l30 8-4 13L2 26zM17 31v12M8 43h18M35 23l8 1-3 9-8-1"/><circle cx="13" cy="21" r="2"/></g></symbol>
+    <symbol id="i-radio" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 16h20v28H15zM20 16V4M20 22h10v7H20zM21 35h0M29 35h0M21 40h0M29 40h0M39 6c3 3 3 8 0 11M34 8c2 2 2 5 0 7"/></g></symbol>
+    <symbol id="i-celular" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h20v42H14zM14 10h20M14 37h20M22 41h4M20 23l4 4 6-8"/></g></symbol>
+    <symbol id="i-curso" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 8l21 10-21 10L3 18zM11 23v11c7 6 19 6 26 0V23M45 18v13"/></g></symbol>
+    <symbol id="i-moeda" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="19"/><path d="M30 17c-3-4-12-4-12 2 0 7 12 3 12 10 0 6-9 6-13 1M24 11v26"/></g></symbol>
+    <symbol id="i-voto" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 26h38v18H5zM12 26V6h24v20M15 32h18M18 15l5 5 8-9"/></g></symbol>
+    <symbol id="i-lei" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5v38M13 43h22M8 12h32M8 12L2 27c3 5 11 5 13 0zM40 12l-7 15c2 5 11 5 13 0z"/></g></symbol>
+    <symbol id="i-escudo" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4l17 5v13c0 11-7 18-17 22C14 40 7 33 7 22V9zM24 13l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></g></symbol>
+    <symbol id="b-academia" viewBox="0 0 48 48"><g fill="none" stroke="#003152" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><g stroke="#E01A35"><path d="M14 13v22M9 17v14M4 21v6M34 13v22M39 17v14M44 21v6"/></g><path stroke="#003152" d="M14 24h20"/></g></symbol>
+    <symbol id="b-saude" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path stroke="#E01A35" d="M24 42C10 33 4 25 4 17c0-10 14-13 20-3 6-10 20-7 20 3 0 8-6 16-20 25z"/><path stroke="#003152" d="M9 25h8l4-8 6 14 4-6h8"/></g></symbol>
+    <symbol id="b-lazer" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path stroke="#003152" d="M5 14h38v7c-4 0-4 7 0 7v7H5v-7c4 0 4-7 0-7z"/><path stroke="#E01A35" d="M24 18l2 4 5 .500-4 3 1.500 5-4.500-2.500-4.500 2.500 1.500-5-4-3 5-.500z"/></g></symbol>
+    <symbol id="b-servicos" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><g stroke="#003152"><circle cx="13" cy="28" r="9"/><circle cx="35" cy="28" r="9"/></g><path stroke="#E01A35" d="M21 26c2-2 4-2 6 0M4 26l5-13h4M44 26l-5-13h-4"/></g></symbol>
+  </svg>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="conv-topo">
-    <img src="logo.jpeg" alt="Logo do SINDGCIT">
-    <h1>Convênios do SINDGCIT</h1>
-    <p>Parcerias com descontos e condições especiais para os Guardas Civis Municipais de Timon filiados ao sindicato.</p>
+  <!-- BARRA DO TOPO -->
+  <div class="barra" id="inicio">
+    <div class="miolo">
+      <span class="sigla">SINDGCIT</span>
+      <a class="tel" href="tel:+5586998181671">(86) 99818-1671</a>
+      <a class="mail" href="mailto:sindgcit21@gmail.com">sindgcit21@gmail.com</a>
+      <a class="filie" href="index.html#filiacao">Filie-se</a>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+  </div>
+
+  <!-- CABEÇALHO -->
+  <header class="topo">
+    <div class="miolo">
+    <a class="logo" href="index.html"><img src="imagens/logo-sindgcit.webp" alt="SINDGCIT, página inicial" width="400" height="409"></a>
+    <p class="nome-site"><span>SINDGCIT</span> <b class="traco">-</b> Sindicato dos Guardas Civis de Timon</p>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#noticias">Notícias</a></li>
+        <li><button type="button" aria-expanded="false">Institucional</button>
+          <ul>
+            <li><a href="index.html#quem-somos">Quem somos</a></li>
+            <li><a href="index.html#diretoria">Diretoria</a></li>
+          </ul></li>
+        <li><button type="button" aria-expanded="false">Benefícios</button>
+          <ul>
+            <li><a href="convenios.html" aria-current="page">Convênios</a></li>
+            <li><a href="treino.html">Treino da Guarda</a></li>
+          </ul></li>
+        <li><button type="button" aria-expanded="false">Documentos</button>
+          <ul>
+            <li><a href="index.html#comunicados">Comunicados</a></li>
+            <li><a href="index.html#oficios">Ofícios</a></li>
+            <li><a href="index.html#legislacao">Legislação</a></li>
+            <li><a href="index.html#filiacao">Ficha de filiação</a></li>
+          </ul></li>
+        <li><a href="index.html#fale-conosco">Contato</a></li>
+      </ul>
+      <form class="busca" id="form-busca" role="search">
+        <label class="so-leitor" for="busca">Buscar notícias</label>
+        <input type="search" id="busca" name="busca" placeholder="Buscar notícias" autocomplete="off">
+        <button type="submit" aria-label="Buscar"><svg aria-hidden="true"><use href="#i-lupa"/></svg></button>
+      </form>
+    </nav>
+    <div class="rapidos">
+      <a class="botao" href="modelo_filiação.pdf" target="_blank" rel="noopener">Ficha de filiação</a>
+      <a class="botao" href="convenios.html">Convênios</a>
+      <a class="botao" href="treino.html">Treino da Guarda</a>
+      <a class="botao" href="index.html#legislacao">Legislação</a>
+    </div>
+    </div>
   </header>
+  <svg class="cunha" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 0H1200V60L0 22Z" fill="#F8C818"/><path d="M0 0H1200V52L0 16Z" fill="#E01A35"/><path d="M0 0H1200V24L0 6Z" fill="#1106CF"/>
+  </svg>
 
-  <nav>
-    <ul>
-      <li><a href="index.html">Página Inicial</a></li>
-      <li><a href="index.html#noticias">Notícias</a></li>
-      <li><a href="index.html#comunicados">Comunicados</a></li>
-      <li><a href="convenios.html" aria-current="page">Convênios</a></li>
-      <li><a href="treino.html">Treino</a></li>
-      <li><a href="index.html#fale-conosco">Fale Conosco</a></li>
-    </ul>
-  </nav>
-
+  <main id="conteudo">
   <section>
-    <h2>Nossos parceiros</h2>
+    <div class="miolo">
+    <h1 class="titulo">Convênios do SINDGCIT</h1>
+    <p class="intro-conv">Parcerias com descontos e condições especiais para os Guardas Civis Municipais de Timon filiados ao sindicato.</p>
+    <h2 class="so-leitor">Nossos parceiros</h2>
     <div class="conv-filtros" role="group" aria-label="Filtrar convênios por categoria">
       <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
       <button type="button" data-filtro="academia" aria-pressed="false">Academias</button>
@@ -96,21 +107,21 @@
     <div class="conv-grade">
 
       <article class="conv-card" data-cat="academia">
-        <span class="conv-tag">Academia</span>
+        <span class="conv-tag raios">Academia</span>
         <h3>Academia Club Fitness</h3>
         <p class="conv-beneficio">Mensalidade de R$ 60,00</p>
         <p class="conv-quem">Para Guardas Municipais de Timon.</p>
       </article>
 
       <article class="conv-card" data-cat="academia">
-        <span class="conv-tag">Academia</span>
+        <span class="conv-tag raios">Academia</span>
         <h3>Academia Mega Fit</h3>
         <p class="conv-beneficio">Mensalidade de R$ 75,00</p>
         <p class="conv-quem">Para Guardas Municipais de Timon.</p>
       </article>
 
       <article class="conv-card" data-cat="academia">
-        <span class="conv-tag">Academia</span>
+        <span class="conv-tag raios">Academia</span>
         <h3>Lions Fitness</h3>
         <p class="conv-beneficio">10% de desconto</p>
         <p class="conv-quem">Para Guardas Municipais, em parceria com o SINDGCIT.</p>
@@ -118,7 +129,7 @@
       </article>
 
       <article class="conv-card" data-cat="saude">
-        <span class="conv-tag">Saúde</span>
+        <span class="conv-tag raios">Saúde</span>
         <h3>Amanda Carvalho – Psicóloga Clínica</h3>
         <p class="conv-beneficio">50% de desconto</p>
         <p>Psicoterapia e avaliação psicológica online. Atendimento a adolescentes, adultos e casais. CRP 06/130802.</p>
@@ -127,7 +138,7 @@
       </article>
 
       <article class="conv-card" data-cat="lazer">
-        <span class="conv-tag">Lazer e cultura</span>
+        <span class="conv-tag raios">Lazer e cultura</span>
         <h3>Sesc</h3>
         <p class="conv-beneficio">Convênio renovado</p>
         <p>Acesso aos serviços e atividades do Sesc para conveniados com a Credencial do Sesc.</p>
@@ -135,7 +146,7 @@
       </article>
 
       <article class="conv-card" data-cat="servicos">
-        <span class="conv-tag">Ótica</span>
+        <span class="conv-tag raios">Ótica</span>
         <h3>ZL Ótica – Boutique dos Óculos</h3>
         <p class="conv-beneficio">Condições especiais</p>
         <p>Parceria firmada com a ZL Ótica e a Boutique dos Óculos Distribuidora.</p>
@@ -143,7 +154,7 @@
       </article>
 
       <article class="conv-card" data-cat="servicos">
-        <span class="conv-tag">Serviços</span>
+        <span class="conv-tag raios">Serviços</span>
         <h3>Tá Limpo Higienizações</h3>
         <p class="conv-beneficio">Condições especiais</p>
         <p>Higienização de sofás, tapetes, carpetes, colchões e bancos de carro, com atendimento a domicílio.</p>
@@ -151,40 +162,38 @@
       </article>
 
     </div>
+    </div>
   </section>
 
   <section class="conv-como">
-    <h2>Como usar os convênios</h2>
+    <div class="miolo">
+    <h2 class="titulo esq">Como usar os convênios</h2>
     <ol>
       <li>Esteja em dia com a filiação ao SINDGCIT.</li>
       <li>Ao contratar o serviço, informe que é Guarda Civil Municipal filiado ao sindicato.</li>
       <li>Em caso de dúvida sobre valores ou documentos exigidos, fale com o sindicato antes.</li>
     </ol>
-    <p class="conv-aviso">Valores e condições podem mudar conforme cada parceiro. Contato do SINDGCIT: (86) 99818-1671 · <a href="mailto:sindgcit21@gmail.com">sindgcit21@gmail.com</a></p>
-    <p class="conv-aviso">Ainda não é filiado? <a href="modelo_filiação.pdf" target="_blank">Baixe a ficha de filiação</a>.</p>
+    <p>Valores e condições podem mudar conforme cada parceiro. Contato do SINDGCIT: (86) 99818-1671 · <a href="mailto:sindgcit21@gmail.com">sindgcit21@gmail.com</a></p>
+    <p>Ainda não é filiado? <a href="modelo_filiação.pdf" target="_blank">Baixe a ficha de filiação</a>.</p>
+    </div>
   </section>
+  </main>
 
-  <p><a class="voltar" href="index.html">← Voltar para a página inicial</a></p>
-
+  <!-- RODAPÉ -->
   <footer>
-    <p>© 2026 - Sindicato dos Guardas Civis Municipais de Timon - SINDGCIT</p>
-    <p>CNPJ: 10.628.195/0001-72 | Endereço: Avenida Tiúba, nº 2020, Bairro: Cícero Ferraz | Email: <a href="mailto:sindgcit21@gmail.com">sindgcit21@gmail.com</a> | Telefone: (86) 99818-1671</p>
+    <div class="miolo">
+      <img src="imagens/logo-sindgcit.webp" alt="" width="400" height="409" loading="lazy">
+      <div>
+        <p><strong>Sindicato dos Guardas Civis Municipais de Timon - SINDGCIT</strong></p>
+        <p>CNPJ: 10.628.195/0001-72</p>
+        <p>Avenida Tiúba, nº 2020, Bairro Cícero Ferraz, Timon-MA</p>
+        <p><span class="linha">Telefone: <a href="tel:+5586998181671">(86) 99818-1671</a></span> <span class="linha">E-mail: <a href="mailto:sindgcit21@gmail.com">sindgcit21@gmail.com</a></span></p>
+      </div>
+    </div>
+    <p class="direitos">© 2026 - Sindicato dos Guardas Civis Municipais de Timon - SINDGCIT</p>
   </footer>
+  <a class="ligar" href="tel:+5586998181671" aria-label="Ligar para o SINDGCIT"><svg aria-hidden="true"><use href="#i-fone"/></svg></a>
 
-  <script>
-    (function () {
-      var botoes = document.querySelectorAll('.conv-filtros button');
-      var cards = document.querySelectorAll('.conv-card');
-      botoes.forEach(function (b) {
-        b.addEventListener('click', function () {
-          var f = b.getAttribute('data-filtro');
-          botoes.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-          cards.forEach(function (c) {
-            c.hidden = !(f === 'todos' || c.getAttribute('data-cat') === f);
-          });
-        });
-      });
-    })();
-  </script>
+  <script src="site.js?v=1"></script>
 </body>
 </html>
