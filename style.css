@@ -223,6 +223,10 @@ dialog.leitura::backdrop{ background:rgba(0,32,56,.78); }
 .leitura-corpo{ padding:0 clamp(18px, 5vw, 48px) 40px; }
 .leitura-corpo h3{ font-size:clamp(1.4rem, 3.4vw, 1.9rem); margin:4px 0 16px; }
 .leitura-corpo p, .leitura-corpo li{ font-size:1.05rem; }
+.leitura-corpo h4, #lista-noticias h4{ font-size:1.2rem; line-height:1.25; color:var(--marinho); margin:28px 0 8px; text-wrap:balance; }
+.leitura-corpo li + li{ margin-top:6px; }
+.foto-noticia{ display:block; width:100%; max-width:520px; height:auto; margin:18px auto; background:var(--marinho); }
+.leitura-corpo .fontes{ font-size:.9rem; margin-top:22px; padding-top:14px; border-top:1px solid var(--cinza-borda); }
 .galeria{ display:flex; gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:8px; }
 .galeria img{ flex:0 0 auto; width:min(80%, 300px); height:auto; scroll-snap-align:start; background:var(--marinho); }
 .dica-galeria{ font-weight:700; color:var(--marinho); }
